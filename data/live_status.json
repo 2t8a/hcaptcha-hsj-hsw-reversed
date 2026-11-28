@@ -1,9 +1,9 @@
 {
-  "version": "663574f4652ac2678652f146dbde9713e07b198cfe75b04e5145f3ee192c84d8",
-  "live_version": "663574f4652ac2678652f146dbde9713e07b198cfe75b04e5145f3ee192c84d8",
-  "checked_at": 1795841239,
-  "generated_at_beijing": "2026-11-28T12:47:19.791+08:00",
-  "generated_at_readable": "2026-11-28 12:47:19 (UTC+8)",
+  "version": "80d2b5acb41d5a163ded87bc7c1e44650da4523716992c84a5dc9576a528fa8b",
+  "live_version": "80d2b5acb41d5a163ded87bc7c1e44650da4523716992c84a5dc9576a528fa8b",
+  "checked_at": 1795873369,
+  "generated_at_beijing": "2026-11-28T21:42:49.803+08:00",
+  "generated_at_readable": "2026-11-28 21:42:49 (UTC+8)",
   "hsj": {
     "ok": true,
     "ciphertext_bytes": 41
@@ -13,6 +13,6 @@
     "ciphertext_bytes": 41
   },
   "ok": true,
-  "hsj_bundle_bytes": 2948342,
-  "hsw_bundle_bytes": 1651550
+  "hsj_bundle_bytes": 2913465,
+  "hsw_bundle_bytes": 1628723
 }
