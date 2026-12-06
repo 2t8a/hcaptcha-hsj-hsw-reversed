@@ -52,13 +52,13 @@
   "use_instead": "live black-box decryptor: `python -m hcaptcha.live decrypt-hsj|decrypt-hsw` (see data/live_status.json)",
   "live_status": "data/live_status.json",
   "live": {
-    "version": "e89fb89b24c1a2144062d2ef61ba3c92df1b746597b9c719eee8b963ae8caa32",
-    "generated_at_beijing": "2026-12-06T05:43:08.446+08:00",
-    "generated_at_readable": "2026-12-06 05:43:08 (UTC+8)",
+    "version": "b5c8d1e17cc0a75f6c04b42934db38d36b5171c9451db2811396e22cac29b308",
+    "generated_at_beijing": "2026-12-06T10:48:51.591+08:00",
+    "generated_at_readable": "2026-12-06 10:48:51 (UTC+8)",
     "ok": true,
     "hsj_ok": true,
     "hsw_ok": true,
-    "hsj_bundle_bytes": 2985594,
-    "hsw_bundle_bytes": 1692673
+    "hsj_bundle_bytes": 2973012,
+    "hsw_bundle_bytes": 1706306
   }
 }
